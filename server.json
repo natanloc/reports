@@ -1,0 +1,156 @@
+{
+	"metrics": [
+		{
+			"id": "Taligado",
+			"data": {
+				"name": "Taligado",
+				"campaignName": "Taligado Campaign",
+				"spend": 2980,
+				"clicks": 5120,
+				"reach": 57340,
+				"frequency": 2.64,
+				"impressions": 93650,
+				"conversationsStarted": 347,
+				"userActions": 13210,
+				"conversationsCost": 38.5,
+				"cpc": 1.85,
+				"ctr": 18.2,
+				"cpm": 2.28,
+				"cpa": 11.78
+			}
+		},
+		{
+			"id": "Google",
+			"data": {
+				"name": "Google",
+				"campaignName": "Google Campaign",
+				"spend": 4120,
+				"clicks": 6840,
+				"reach": 62500,
+				"frequency": 3.1,
+				"impressions": 101230,
+				"conversationsStarted": 412,
+				"userActions": 15800,
+				"conversationsCost": 39.9,
+				"cpc": 2.05,
+				"ctr": 19.7,
+				"cpm": 2.39,
+				"cpa": 13.1
+			}
+		},
+		{
+			"id": "IFood",
+			"data": {
+				"name": "IFood",
+				"campaignName": "IFood Campaign",
+				"spend": 3700,
+				"clicks": 5430,
+				"reach": 58920,
+				"frequency": 2.81,
+				"impressions": 98000,
+				"conversationsStarted": 390,
+				"userActions": 14750,
+				"conversationsCost": 36.2,
+				"cpc": 1.99,
+				"ctr": 17.8,
+				"cpm": 2.1,
+				"cpa": 12.5
+			}
+		},
+		{
+			"id": "DragonBallZ",
+			"data": {
+				"name": "Dragon Ball Z",
+				"campaignName": "DBZ Campaign",
+				"spend": 2950,
+				"clicks": 4600,
+				"reach": 52000,
+				"frequency": 2.5,
+				"impressions": 86000,
+				"conversationsStarted": 330,
+				"userActions": 12950,
+				"conversationsCost": 36,
+				"cpc": 1.75,
+				"ctr": 16.3,
+				"cpm": 2.01,
+				"cpa": 11.2
+			}
+		},
+		{
+			"id": "Playstation",
+			"data": {
+				"name": "Playstation",
+				"campaignName": "PlayStation Campaign",
+				"spend": 3400,
+				"clicks": 4980,
+				"reach": 56200,
+				"frequency": 2.7,
+				"impressions": 91000,
+				"conversationsStarted": 358,
+				"userActions": 13800,
+				"conversationsCost": 39.7,
+				"cpc": 1.92,
+				"ctr": 18.1,
+				"cpm": 2.23,
+				"cpa": 12.95
+			}
+		},
+		{
+			"id": "GrandChase",
+			"data": {
+				"name": "Grand Chase",
+				"campaignName": "GC Campaign",
+				"spend": 3100,
+				"clicks": 4740,
+				"reach": 55000,
+				"frequency": 2.66,
+				"impressions": 89000,
+				"conversationsStarted": 340,
+				"userActions": 13000,
+				"conversationsCost": 37.2,
+				"cpc": 1.82,
+				"ctr": 17.3,
+				"cpm": 2.18,
+				"cpa": 11.9
+			}
+		},
+		{
+			"id": "Transformice",
+			"data": {
+				"name": "Transformice",
+				"campaignName": "Transformice Campaign",
+				"spend": 2760,
+				"clicks": 4300,
+				"reach": 50700,
+				"frequency": 2.52,
+				"impressions": 85000,
+				"conversationsStarted": 315,
+				"userActions": 12300,
+				"conversationsCost": 35,
+				"cpc": 1.71,
+				"ctr": 16,
+				"cpm": 1.95,
+				"cpa": 10.85
+			}
+		},
+		{
+			"id": "ClubPenguin",
+			"data": {
+				"name": "Club Penguin",
+				"campaignName": "Club Penguin Campaign",
+				"spend": 2890,
+				"clicks": 4450,
+				"reach": 53000,
+				"frequency": 2.61,
+				"impressions": 87000,
+				"conversationsStarted": 328,
+				"userActions": 12590,
+				"conversationsCost": 36.5,
+				"cpc": 1.78,
+				"ctr": 17,
+				"cpm": 2.07,
+				"cpa": 11.45
+			}
+		}
+	]
+}
